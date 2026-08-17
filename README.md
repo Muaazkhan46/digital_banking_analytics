@@ -155,3 +155,24 @@ The final Power BI dashboard:
 **Business Intelligence / Data Analytics Project**
 
 This project demonstrates an end-to-end approach to converting raw transaction data into an interactive business dashboard.
+
+## 📊 Key Business Insights
+
+- Mumbai has the highest transaction value among the major locations analyzed.
+- New Delhi and Bangalore are the next significant contributors to transaction value.
+- Transaction value and transaction volume show a declining trend from August to October 2016.
+- Male customers have the highest average account balance among the available gender categories.
+- The Top 10 Customers analysis shows that a relatively small group of customers contributes a significant portion of transaction value.
+
+## 🛠️ Skills & Tools
+
+- Power BI
+- DAX
+- Power Query
+- Data Cleaning & Transformation
+- Data Modeling
+- Data Visualization
+- Business Intelligence
+- KPI Development
+- Exploratory Data Analysis
+- Business Insights & Reporting
